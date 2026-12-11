@@ -2,6 +2,6 @@
   "name": "desk2app-cloudflare-workers-example",
   "private": true,
   "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy" },
-  "dependencies": { "@desk2app/sdk": "^1.0.1" },
+  "dependencies": { "@desk2app/sdk": "^1.1.0" },
   "devDependencies": { "wrangler": "^4.172.0" }
 }

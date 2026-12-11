@@ -29,7 +29,7 @@ Deploy with `npx wrangler secret put DESK2APP_API_KEY` and `npm run deploy`.
 
 ## What's inside
 
-- `src/index.ts`: one `fetch` handler. It passes `apiKey` from `env` and `fetch` as an arrow function (the Workers runtime rejects a detached `fetch` with "Illegal invocation").
+- `src/index.ts`: one `fetch` handler. It passes `apiKey` from `env` (Workers secrets arrive there). Needs `@desk2app/sdk` 1.1 or later.
 
 | Endpoint | What it does |
 |---|---|

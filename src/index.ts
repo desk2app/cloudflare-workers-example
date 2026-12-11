@@ -12,11 +12,9 @@ const currentUser = (_req: Request) => ({ id: 'demo-user', name: 'Demo user' });
 export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     // Pass the secret from the env binding (process.env is not guaranteed on Workers).
-    // Pass fetch as an arrow function: workerd rejects a detached fetch ("Illegal invocation").
     const d2a = new Desk2App({
       apiKey: env.DESK2APP_API_KEY,
       baseUrl: env.DESK2APP_API_URL,
-      fetch: (input, init) => fetch(input, init),
     });
     const { pathname } = new URL(req.url);
     if (req.method !== 'POST') return new Response('Not found', { status: 404 });
